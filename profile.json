@@ -1,0 +1,137 @@
+{
+  "login": "Rudransh-1508",
+  "display_name": "Rudransh Singh Rathore",
+  "wordmark": [
+    "Rudransh",
+    "Rathore"
+  ],
+  "portrait": "assets/portrait.png",
+  "headline": "AI engineer · B.Tech Software Engineering at DTU",
+  "role_line": "AI Agents / LLM Evals / Agent Security",
+  "location": "New Delhi, India",
+  "quote": "Is anyone really free?",
+  "about_title": "Who's behind the commits",
+  "about": "Software Engineering undergrad at Delhi Technological University who builds AI systems that hold up in production. Right now I'm building LLM evaluation for Swiggy's conversational AI and a 7-agent ad campaign pipeline at Gauge Advertising, and researching where safety gates for coding agents break. Before that I worked on RAG, super-resolution and speaker diarization for the Indian Army (DGIS).",
+  "focus_tags": [
+    "LLM evals",
+    "Multi-agent systems",
+    "RAG",
+    "Agent security",
+    "Kaggle"
+  ],
+  "toolbox_extra": [
+    "PyTorch",
+    "TensorFlow",
+    "Hugging Face",
+    "LangGraph",
+    "LangChain",
+    "CrewAI",
+    "MCP",
+    "FastAPI",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "GCP Vertex AI",
+    "MLflow"
+  ],
+  "highlights": [
+    {
+      "title": "LLM evaluation",
+      "text": "LLM-as-a-judge eval suites that de-risk moving a production chatbot to a next-gen model."
+    },
+    {
+      "title": "Multi-agent systems",
+      "text": "Agent pipelines that turn one brief into a full campaign: strategy, copy and creatives."
+    },
+    {
+      "title": "Agent security",
+      "text": "750+ sandboxed commands showing where safety gates for coding agents really break."
+    }
+  ],
+  "experience": [
+    {
+      "dates": "Jun - Aug 2025",
+      "role": "AI/ML Intern",
+      "org": "DGIS, Indian Army",
+      "text": "RAG, 2-4x super-resolution, audio enhancement and speaker diarization over 100+ hours of data."
+    },
+    {
+      "dates": "Jun 2026 - now",
+      "role": "AI Engineering Intern",
+      "org": "Gauge Advertising",
+      "text": "7-agent LLM system that turns a brand brief into campaigns, across 16+ generative models."
+    },
+    {
+      "dates": "Oct 2026 - now",
+      "role": "Data Science Intern",
+      "org": "Swiggy",
+      "text": "LLM eval harness and prompt redesign for the production conversational AI chatbot."
+    }
+  ],
+  "achievements": [
+    "**Kaggle Competitions Expert**, top ~0.8% globally; bronze medals in the NeurIPS Open Polymer Prediction Challenge 2025 and Stanford RNA 3D Folding Part 2",
+    "**National Winner, Smart India Hackathon 2025** for an AI attendance system that ended proxy attendance and cut processing time by 70%",
+    "**Paper under review at AGENT@ICSE**: *The Gate Is Not the Guarantee*, on where authorization for coding-agent tool calls breaks",
+    "**National Finalist, IndiaAI GenAI Hackathon 2025** (IBM Research India) and **Finalist, OpenEnv Hack** by Scaler x Meta",
+    "**Winner**, Israeli-India Hackathon 2025 and Synaptix Hackathon 2024; **3rd**, National Geo AI Hackathon (Techfest IIT Bombay); **Runner-up**, ArmorIQ x OpenClaw Hack",
+    "**Co-Head**, ACM Student Chapter DTU and **Joint Treasurer**, AI & ML Society (AIMS) DTU"
+  ],
+  "projects": [
+    {
+      "repo": "gate-is-not-the-guarantee",
+      "label": "gate != guarantee",
+      "blurb": "Paper and sandbox benchmark: LLM judges are usually right, but the wiring around them let 75 of 127 dangerous commands run."
+    },
+    {
+      "repo": "Miracle-Pay",
+      "label": "MiraclePay",
+      "blurb": "Agentic commerce: a 4-tier multi-agent payment system with A2A/AP2 orchestration, MCP tools and verifiable audit logs."
+    },
+    {
+      "repo": "retcon",
+      "label": "retcon"
+    },
+    {
+      "repo": "Pocket-Claude",
+      "label": "Pocket Claude",
+      "blurb": "Your terminal in your pocket: run Claude Code from WhatsApp."
+    },
+    {
+      "repo": "Pluvial-AI",
+      "label": "Pluvial AI",
+      "blurb": "Agents argue over live ground data, with every claim pinned to a point on the map."
+    },
+    {
+      "repo": "geospatial-measurement-api",
+      "label": "geo measure API"
+    }
+  ],
+  "contact_title": "Let's build something",
+  "contact_text": "Always up for working with people who care about craft, context and shipping the useful version.",
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "Rudransh-1508",
+      "url": "https://github.com/Rudransh-1508",
+      "mark": "gh"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "rudransh-singh-rathore",
+      "url": "https://www.linkedin.com/in/rudransh-singh-rathore/",
+      "mark": "in"
+    },
+    {
+      "label": "Kaggle",
+      "handle": "rudranshsinghrathore",
+      "url": "https://www.kaggle.com/rudranshsinghrathore",
+      "mark": "k"
+    },
+    {
+      "label": "X",
+      "handle": "Rudransh_15",
+      "url": "https://x.com/Rudransh_15",
+      "mark": "X"
+    }
+  ]
+}
