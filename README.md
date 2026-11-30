@@ -20,11 +20,11 @@
 
 ## Who's behind the commits
 
-Software Engineering undergrad at Delhi Technological University who builds AI systems that hold up in production. Right now I'm building LLM evaluation for Swiggy's conversational AI and a 7-agent ad campaign pipeline at Gauge Advertising, and researching where safety gates for coding agents break. Before that I worked on RAG, super-resolution and speaker diarization for the Indian Army (DGIS).
+Software Engineering undergrad at Delhi Technological University who builds AI systems that hold up in production. Right now I'm building LLM evaluation for Swiggy's conversational AI and a 7-agent ad campaign pipeline at Gauge Advertising, and researching where safety gates for coding agents break. Before that I shipped edge vision for drones at Bramer, RAG and audio AI for the Indian Army (DGIS), and medical RAG at OEJA Healthtech.
 
 **Focus:** `LLM evals` · `Multi-agent systems` · `RAG` · `Agent security` · `Kaggle`
 
-<sub><b>LIVE SIGNAL</b> &nbsp; 46 public repos · 856 contributions this year · 115 active days · 10 followers</sub>
+<sub><b>LIVE SIGNAL</b> &nbsp; 46 public repos · 857 contributions this year · 109 active days · 10 followers</sub>
 
 <p align="center">
 <picture>
@@ -133,7 +133,6 @@ Software Engineering undergrad at Delhi Technological University who builds AI s
 
 - **Kaggle Competitions Expert**, top ~0.8% globally; bronze medals in the NeurIPS Open Polymer Prediction Challenge 2025 and Stanford RNA 3D Folding Part 2
 - **National Winner, Smart India Hackathon 2025** for an AI attendance system that ended proxy attendance and cut processing time by 70%
-- **Paper under review at AGENT@ICSE**: *The Gate Is Not the Guarantee*, on where authorization for coding-agent tool calls breaks
 - **National Finalist, IndiaAI GenAI Hackathon 2025** (IBM Research India) and **Finalist, OpenEnv Hack** by Scaler x Meta
 - **Winner**, Israeli-India Hackathon 2025 and Synaptix Hackathon 2024; **3rd**, National Geo AI Hackathon (Techfest IIT Bombay); **Runner-up**, ArmorIQ x OpenClaw Hack
 - **Co-Head**, ACM Student Chapter DTU and **Joint Treasurer**, AI & ML Society (AIMS) DTU
@@ -166,7 +165,7 @@ Software Engineering undergrad at Delhi Technological University who builds AI s
   <img src="assets/heatmap-dark.svg" width="100%" alt="Contribution heatmap" />
 </picture>
 
-<p align="center"><sub>1 day current streak · 9 day longest streak · 115 active days</sub></p>
+<p align="center"><sub>2 day current streak · 9 day longest streak · 109 active days</sub></p>
 
 <p align="center">
 <picture>

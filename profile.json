@@ -11,7 +11,7 @@
   "location": "New Delhi, India",
   "quote": "Is anyone really free?",
   "about_title": "Who's behind the commits",
-  "about": "Software Engineering undergrad at Delhi Technological University who builds AI systems that hold up in production. Right now I'm building LLM evaluation for Swiggy's conversational AI and a 7-agent ad campaign pipeline at Gauge Advertising, and researching where safety gates for coding agents break. Before that I worked on RAG, super-resolution and speaker diarization for the Indian Army (DGIS).",
+  "about": "Software Engineering undergrad at Delhi Technological University who builds AI systems that hold up in production. Right now I'm building LLM evaluation for Swiggy's conversational AI and a 7-agent ad campaign pipeline at Gauge Advertising, and researching where safety gates for coding agents break. Before that I shipped edge vision for drones at Bramer, RAG and audio AI for the Indian Army (DGIS), and medical RAG at OEJA Healthtech.",
   "focus_tags": [
     "LLM evals",
     "Multi-agent systems",
@@ -50,28 +50,39 @@
   ],
   "experience": [
     {
+      "dates": "Oct 2026 - now",
+      "role": "Data Science Intern",
+      "org": "Swiggy",
+      "text": "LLM eval harness with LLM-as-a-judge and prompt redesign for the production conversational AI."
+    },
+    {
+      "dates": "Jun 2026 - now",
+      "role": "AI Engineering Intern",
+      "org": "Gauge Advertising",
+      "text": "7-agent LLM system that turns one brand brief into full campaigns, across 16+ generative models."
+    },
+    {
+      "dates": "Jan - Mar 2026",
+      "role": "ML Engineer",
+      "org": "Bramer",
+      "text": "Edge vision for iDEX drones on Jetson AGX Orin: 30-40% lower latency via quantization and TensorRT."
+    },
+    {
       "dates": "Jun - Aug 2025",
       "role": "AI/ML Intern",
       "org": "DGIS, Indian Army",
       "text": "RAG, 2-4x super-resolution, audio enhancement and speaker diarization over 100+ hours of data."
     },
     {
-      "dates": "Jun 2026 - now",
-      "role": "AI Engineering Intern",
-      "org": "Gauge Advertising",
-      "text": "7-agent LLM system that turns a brand brief into campaigns, across 16+ generative models."
-    },
-    {
-      "dates": "Oct 2026 - now",
-      "role": "Data Science Intern",
-      "org": "Swiggy",
-      "text": "LLM eval harness and prompt redesign for the production conversational AI chatbot."
+      "dates": "Feb - Aug 2025",
+      "role": "R&D Intern",
+      "org": "OEJA Healthtech",
+      "text": "ICD-based RAG for medical records; lifted medical coding and diagnosis accuracy from 78% to 93%."
     }
   ],
   "achievements": [
     "**Kaggle Competitions Expert**, top ~0.8% globally; bronze medals in the NeurIPS Open Polymer Prediction Challenge 2025 and Stanford RNA 3D Folding Part 2",
     "**National Winner, Smart India Hackathon 2025** for an AI attendance system that ended proxy attendance and cut processing time by 70%",
-    "**Paper under review at AGENT@ICSE**: *The Gate Is Not the Guarantee*, on where authorization for coding-agent tool calls breaks",
     "**National Finalist, IndiaAI GenAI Hackathon 2025** (IBM Research India) and **Finalist, OpenEnv Hack** by Scaler x Meta",
     "**Winner**, Israeli-India Hackathon 2025 and Synaptix Hackathon 2024; **3rd**, National Geo AI Hackathon (Techfest IIT Bombay); **Runner-up**, ArmorIQ x OpenClaw Hack",
     "**Co-Head**, ACM Student Chapter DTU and **Joint Treasurer**, AI & ML Society (AIMS) DTU"

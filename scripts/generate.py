@@ -537,35 +537,40 @@ def heatmap(p: dict, mode: str, d: dict) -> str:
 
 
 def experience(p: dict, mode: str, d: dict) -> str:
+    """Vertical timeline, newest first, in the order given in profile.json."""
     items = CFG["experience"]
-    n = len(items)
-    col = (W - 112) / n
-    wrapped = [wrap(it["text"], int((col - 40) / 8.4)) for it in items]
-    ly = 214
-    h = ly + 132 + 22 * max(len(w) for w in wrapped) + 30
-    css = (".line{transform-box:fill-box;transform-origin:left;"
-           "animation:grow 1.6s .2s cubic-bezier(.4,0,.2,1) backwards}@keyframes grow{from{transform:scaleX(0)}}"
+    lx, cx = 56, 300          # dates column, content column
+    line_x = cx - 32
+    top, row = 196, 92
+    wrapped = [wrap(it["text"], int((W - 56 - cx) / 8.4)) for it in items]
+    heights = [row + 20 * (len(w) - 1) for w in wrapped]
+    h = top + sum(heights) + 10
+    css = (".vline{transform-box:fill-box;transform-origin:top;"
+           "animation:vgrow 1.8s .2s cubic-bezier(.4,0,.2,1) backwards}@keyframes vgrow{from{transform:scaleY(0)}}"
            ".ring{transform-box:fill-box;transform-origin:center;animation:ring 2.6s ease-out infinite}"
            "@keyframes ring{0%{transform:scale(.6);opacity:.8}100%{transform:scale(2.2);opacity:0}}")
     body = header(p, "Experience", "Where the work happened")
-    body += (f'<line x1="56" y1="{ly}" x2="{W - 56}" y2="{ly}" stroke="{p["dim"]}" stroke-width="2"/>'
-             f'<line class="line" x1="56" y1="{ly}" x2="{W - 56}" y2="{ly}" stroke="{p["a1"]}" stroke-width="2" stroke-opacity=".6"/>')
+    last_y = top + sum(heights[:-1])
+    body += (f'<line x1="{line_x}" y1="{top}" x2="{line_x}" y2="{last_y}" stroke="{p["dim"]}" stroke-width="2"/>'
+             f'<line class="vline" x1="{line_x}" y1="{top}" x2="{line_x}" y2="{last_y}" stroke="{p["a1"]}" stroke-width="2" stroke-opacity=".55"/>')
+    y = top
     for i, (it, lines) in enumerate(zip(items, wrapped)):
-        x = 56 + i * col
         current = "now" in it["dates"]
         color = p["a2"] if current else p["a1"]
-        desc = "".join(f'<text x="{x:.0f}" y="{ly + 120 + j * 22}" font-size="14" fill="{p["sub"]}">{esc(t)}</text>'
+        org_x = cx + (len(it["role"]) + 3) * 20 * .6
+        desc = "".join(f'<text x="{cx}" y="{y + 32 + j * 20}" font-size="14" fill="{p["sub"]}">{esc(t)}</text>'
                        for j, t in enumerate(lines))
         body += (
-            f'<g class="rise" style="animation-delay:{.4 + i * .3:.2f}s">'
-            f'<text x="{x:.0f}" y="{ly - 22}" font-size="12" letter-spacing="2" fill="{p["muted"]}">{esc(it["dates"].upper())}</text>'
-            + (f'<circle class="ring" style="animation-delay:{i * .8:.1f}s" cx="{x + 7:.0f}" cy="{ly}" r="7" fill="none" stroke="{color}"/>' if current else "")
-            + f'<circle cx="{x + 7:.0f}" cy="{ly}" r="7" fill="{p["card"]}" stroke="{color}" stroke-width="2"/>'
-            f'<circle cx="{x + 7:.0f}" cy="{ly}" r="3" fill="{color}"/>'
-            f'<text x="{x:.0f}" y="{ly + 50}" font-size="20" fill="{p["text"]}">{esc(it["role"])}</text>'
-            f'<text x="{x:.0f}" y="{ly + 78}" font-size="15" fill="{color}">{esc(it["org"])}</text>'
+            f'<g class="rise" style="animation-delay:{.3 + i * .18:.2f}s">'
+            f'<text x="{lx}" y="{y + 5}" font-size="12" letter-spacing="2" fill="{p["muted"]}">{esc(it["dates"].upper())}</text>'
+            + (f'<circle class="ring" style="animation-delay:{i * .8:.1f}s" cx="{line_x}" cy="{y}" r="7" fill="none" stroke="{color}"/>' if current else "")
+            + f'<circle cx="{line_x}" cy="{y}" r="7" fill="{p["card"]}" stroke="{color}" stroke-width="2"/>'
+            f'<circle cx="{line_x}" cy="{y}" r="3" fill="{color}"/>'
+            f'<text x="{cx}" y="{y + 7}" font-size="20" fill="{p["text"]}">{esc(it["role"])}</text>'
+            f'<text x="{org_x:.0f}" y="{y + 7}" font-size="16" fill="{color}">{esc(it["org"])}</text>'
             f"{desc}</g>"
         )
+        y += heights[i]
     return svg(p, h, body, css, label="Work experience timeline")
 
 
