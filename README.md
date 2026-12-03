@@ -24,7 +24,7 @@ Software Engineering undergrad at Delhi Technological University who builds AI s
 
 **Focus:** `LLM evals` · `Multi-agent systems` · `RAG` · `Agent security` · `Kaggle`
 
-<sub><b>LIVE SIGNAL</b> &nbsp; 46 public repos · 860 contributions this year · 116 active days · 10 followers</sub>
+<sub><b>LIVE SIGNAL</b> &nbsp; 45 public repos · 860 contributions this year · 116 active days · 10 followers</sub>
 
 <p align="center">
 <picture>
@@ -89,32 +89,28 @@ Software Engineering undergrad at Delhi Technological University who builds AI s
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Rudransh-1508/gate-is-not-the-guarantee"><b>gate-is-not-the-guarantee</b></a><br/>
-<sub>Paper and sandbox benchmark: LLM judges are usually right, but the wiring around them let 75 of 127 dangerous commands run.</sub><br/>
-<sub><code>Python</code></sub>
-</td><td width="50%" valign="top">
 <a href="https://github.com/Rudransh-1508/Miracle-Pay"><b>Miracle-Pay</b></a><br/>
 <sub>Agentic commerce: a 4-tier multi-agent payment system with A2A/AP2 orchestration, MCP tools and verifiable audit logs.</sub><br/>
 <sub><code>TypeScript</code></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</td><td width="50%" valign="top">
 <a href="https://github.com/Rudransh-1508/retcon"><b>retcon</b></a><br/>
 <sub>Agent memory that can take things back: provenance-tracked beliefs over FalkorDB that revise real GitHub work when security advisories are withdrawn.</sub><br/>
 <sub><code>TypeScript</code></sub>
-</td><td width="50%" valign="top">
-<a href="https://github.com/Rudransh-1508/Pocket-Claude"><b>Pocket-Claude</b></a><br/>
-<sub>Your terminal in your pocket: run Claude Code from WhatsApp.</sub><br/>
-<sub><code>TypeScript</code></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Rudransh-1508/Pocket-Claude"><b>Pocket-Claude</b></a><br/>
+<sub>Your terminal in your pocket: run Claude Code from WhatsApp.</sub><br/>
+<sub><code>TypeScript</code></sub>
+</td><td width="50%" valign="top">
 <a href="https://github.com/Rudransh-1508/Pluvial-AI"><b>Pluvial-AI</b></a><br/>
 <sub>Agents argue over live ground data, with every claim pinned to a point on the map.</sub><br/>
 <sub><code>Python</code></sub>
-</td><td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Rudransh-1508/geospatial-measurement-api"><b>geospatial-measurement-api</b></a><br/>
 <sub>FastAPI service that measures Shapefile/KML/KMZ features accurately anywhere on Earth: per-feature equal-area/equidistant projections with a geodesic cross-check.</sub><br/>
 <sub><code>Python</code></sub>
@@ -165,7 +161,7 @@ Software Engineering undergrad at Delhi Technological University who builds AI s
   <img src="assets/heatmap-dark.svg" width="100%" alt="Contribution heatmap" />
 </picture>
 
-<p align="center"><sub>2 day current streak · 9 day longest streak · 116 active days</sub></p>
+<p align="center"><sub>0 day current streak · 9 day longest streak · 116 active days</sub></p>
 
 <p align="center">
 <picture>
