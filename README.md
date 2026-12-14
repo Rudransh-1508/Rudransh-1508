@@ -24,7 +24,7 @@ Software Engineering undergrad at Delhi Technological University who builds AI s
 
 **Focus:** `LLM evals` · `Multi-agent systems` · `RAG` · `Agent security` · `Kaggle`
 
-<sub><b>LIVE SIGNAL</b> &nbsp; 45 public repos · 858 contributions this year · 112 active days · 10 followers</sub>
+<sub><b>LIVE SIGNAL</b> &nbsp; 45 public repos · 851 contributions this year · 112 active days · 10 followers</sub>
 
 <p align="center">
 <picture>
