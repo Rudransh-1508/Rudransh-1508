@@ -161,7 +161,7 @@ Software Engineering undergrad at Delhi Technological University who builds AI s
   <img src="assets/heatmap-dark.svg" width="100%" alt="Contribution heatmap" />
 </picture>
 
-<p align="center"><sub>1 day current streak · 9 day longest streak · 113 active days</sub></p>
+<p align="center"><sub>0 day current streak · 9 day longest streak · 113 active days</sub></p>
 
 <p align="center">
 <picture>
